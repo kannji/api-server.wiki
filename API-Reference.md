@@ -6,8 +6,6 @@ Server-root-url: `http://217.182.128.241/kannji/api/`
 
 Requirements:
 * get User information
-..* Name
-..* Avatar
 * search users
 * get learning lists
 * search learning lists
